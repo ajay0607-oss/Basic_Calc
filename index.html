@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- Link to the CSS file for styling -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Outer box for the glass effect -->
+    <div class="calculator-box">
+        <!-- Main container for the calculator grid -->
+        <div class="calculator-container">
+            <!-- The calculator display screen -->
+            <div class="calculator-display">
+                <div data-previous-operand class="previous-operand"></div>
+                <div data-current-operand class="current-operand"></div>
+            </div>
+
+            <!-- The buttons are arranged here -->
+            
+            <button data-all-clear>C</button>
+            <button data-delete>DEL</button>
+            <button data-operator>%</button>
+            <button data-operator class="operator-plus">+</button>
+
+            <button data-number>7</button>
+            <button data-number>8</button>
+            <button data-number>9</button>
+
+            <button data-operator class="operator-slash">/</button>
+            <button data-number>4</button>
+            <button data-number>5</button>
+            <button data-number>6</button>
+
+            <button data-operator class="operator-asterisk">*</button>
+            <button data-number>1</button>
+            <button data-number>2</button>
+            <button data-number>3</button>
+
+            <button data-operator class="operator-minus">-</button>
+            <button data-number>0</button>
+            <button data-number>.</button>
+            
+            
+            <button data-equals class="equals-button">=</button>
+            
+            
+            
+            
+        </div>
+    </div>
+    
+    <!-- Link to the JavaScript file for functionality -->
+    <script src="script.js" defer></script>
+</body>
+</html>
